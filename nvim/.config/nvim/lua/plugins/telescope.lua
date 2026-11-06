@@ -56,10 +56,10 @@ return {
 			{ "<leader>be", call_telescope("buffers"), desc = "Find Buffer" },
 			{
 				"<leader>e",
-				call_telescope("file_browser", { path = "%:p:h", select_buffer = true, initial_mode = "normal" }),
+				"<cmd>Telescope file_browser path=%:p:h select_buffer=true initial_mode=normal<cr>",
 				desc = "Explorer",
 			},
-			{ "<leader>E", call_telescope("file_browser", { initial_mode = "normal" }), desc = "Explorer root" },
+			{ "<leader>E", "<cmd>Telescope file_browser initial_mode=normal<cr>", desc = "Explorer root" },
 			-- LSP
 			{
 				"<leader>cb",

@@ -4,7 +4,7 @@ return {
 		---@type opencode.Opts
 		vim.g.opencode_opts = {}
 
-		vim.keymap.set({ "n", "x" }, "<C-a>", function()
+		vim.keymap.set({ "n", "x" }, "<C-c>", function()
 			require("opencode").ask("@this: ")
 		end, { desc = "Ask OpenCode…" })
 		vim.keymap.set({ "n", "x" }, "<C-x>", function()

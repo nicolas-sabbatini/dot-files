@@ -12,7 +12,7 @@ return {
 				sh = { "shfmt" },
 				javascript = { "prettier" },
 				typescript = { "prettier" },
-				json = { "prettier" },
+				json = { "jq" },
 				html = { "prettier" },
 				css = { "prettier" },
 				markdown = { "prettier" },
