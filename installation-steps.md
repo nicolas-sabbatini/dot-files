@@ -10,7 +10,7 @@ sudo dnf install luarocks stow git cmake freetype-devel \
   wayland-devel wayland-protocols-devel clang-devel systemd-devel \
   expat-devel pcre2-devel libzstd-devel gtk3-devel libasan-static libasan \
   ImageMagick ImageMagick-devel fzf binutils binutils-devel \
-  fuse fuse-libs hyperfine vulkan-headers vulkan-loader-devel
+  fuse fuse-libs hyperfine vulkan-headers vulkan-loader-devel vulkan-validation-layers
 ```
 
 ## Ubuntu
